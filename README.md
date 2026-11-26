@@ -1,9 +1,5 @@
 # Quake 3 MD3 Model Viewer
-[https://igiteam.github.io/q3dmd3](https://igiteam.github.io/q3dmd3)
-
-[https://sbuggay.github.io/bspview](https://sbuggay.github.io/bspview)
-
-[https://razer-rbi.github.io/aas-playground](https://razer-rbi.github.io/aas-playground)
+[q3dmd3](https://igiteam.github.io/q3dmd3) [bspview](https://sbuggay.github.io/bspview) [aas-playground](https://razer-rbi.github.io/aas-playground)
 
 ![screenshot](./screenshot.jpg)
 
