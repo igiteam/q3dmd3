@@ -1,4 +1,9 @@
 # Quake 3 MD3 Model Viewer
+[https://igiteam.github.io/q3dmd3](https://igiteam.github.io/q3dmd3)
+
+[https://sbuggay.github.io/bspview](https://sbuggay.github.io/bspview)
+
+[https://razer-rbi.github.io/aas-playground](https://razer-rbi.github.io/aas-playground)
 
 ![screenshot](./screenshot.jpg)
 
@@ -24,18 +29,6 @@ To open a model:
 
 To open a weapon:
 	Select the *.md3 file in the weapons2/* subdirectory.
-
-# q1tools.github.io
-
-js web tools:<br>
-https://q1tools.github.io
-
-credits:
-
-https://github.com/andyp123/quake_web_tools<br>
-https://github.com/qw-tools<br>
-https://github.com/timbergeron/qwtfnmaker<br>
-https://icculus.org/~marco/q1tools.html
 
 
 # AAS Bot Navigation Viewer
@@ -121,3 +114,17 @@ npm start
 
 - http://www.gamers.org/dEngine/quake/spec/quake-spec34/qkspec_4.htm
 - http://hlbsp.sourceforge.net/index.php?content=bspdef
+
+
+# q1tools.github.io
+
+js web tools:<br>
+https://q1tools.github.io
+
+credits:
+
+https://github.com/andyp123/quake_web_tools<br>
+https://github.com/qw-tools<br>
+https://github.com/timbergeron/qwtfnmaker<br>
+https://icculus.org/~marco/q1tools.html
+
