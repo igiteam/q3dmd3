@@ -37,7 +37,7 @@ and to aid in understanding of how AAS-based pathfinding works.
 
 [Click here to open the viewer](https://razer-rbi.github.io/aas-playground/)
 
-![Screenshot of q3dm5](screenshot.png)
+![Screenshot of q3dm5](https://raw.githubusercontent.com/igiteam/q3-aas-navmesh-viewer/refs/heads/master/screenshot.png)
 
 If you are a developer or modder, you can find more information about the
 Quake 3 bot AI and pathfinding in the
@@ -51,7 +51,7 @@ Versions 5 and 4 are supported.
 * Cluster portal rendering
 * Editable colors and opacity, toggleable visibility
 
-![Screenshot of q3dm12](screenshot2.png)
+![Screenshot of q3dm12](https://raw.githubusercontent.com/igiteam/q3-aas-navmesh-viewer/refs/heads/master/screenshot2.png)
 
 ## Quake 2 support
 If you want to generate AAS for a Quake 2 map, you can try out my
